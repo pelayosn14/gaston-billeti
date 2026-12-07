@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google Search Console: paste the verification meta tag here -->
+<title>Gaston Billeti Subidas</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header>
+  <a class="marca" href="./">Gaston Billeti Subidas</a>
+  <h1>A private upload tool for one YouTube channel</h1>
+  <p class="sub">Used only by the owner of the YouTube channel “Música Argentina by Gastón Billeti”.</p>
+  <nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+</header>
+<main>
+  <h2>What it is</h2>
+  <p>Gaston Billeti Subidas is a small command-line script that runs on the channel owner’s own computer.
+  It uses the YouTube API Services (YouTube Data API v3) to upload the channel’s own music mixes to the
+  channel’s own YouTube account, instead of uploading them by hand in YouTube Studio.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Uploads one video file per day with <code>videos.insert</code> (title, description, tags, category Music,
+      “made for kids: no”, and the altered or synthetic content disclosure).</li>
+    <li>Schedules the publication time with <code>status.publishAt</code>.</li>
+    <li>Sets the video thumbnail with <code>thumbnails.set</code>.</li>
+    <li>Checks which channel is authorized with <code>channels.list</code> (<code>mine=true</code>).</li>
+  </ul>
+
+  <h2>What it does not do</h2>
+  <ul>
+    <li>It is not a public service: there is no sign-up, no other users and no website login.</li>
+    <li>It does not read, collect or store data about viewers or any other YouTube user.</li>
+    <li>It does not display, modify or delete other people’s content.</li>
+    <li>It does not send any YouTube data to third parties.</li>
+  </ul>
+
+  <div class="caja">
+    <p>By using this tool you agree to be bound by the
+    <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.
+    Google’s handling of data is described in the
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  </div>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:gastonbilleti@gmail.com">gastonbilleti@gmail.com</a></p>
+</main>
+<footer>Gaston Billeti Subidas · Uses YouTube API Services · Not affiliated with or endorsed by YouTube or Google.</footer>
+</body>
+</html>
